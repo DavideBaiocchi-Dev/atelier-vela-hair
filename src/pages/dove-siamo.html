@@ -1,0 +1,39 @@
+<!--meta {"titolo": "Dove siamo e orari | Atelier Vela Hair, Centro Storico", "descrizione": "Atelier Vela Hair in Via Rossini 42, Centro Storico (Pesaro), vicino alla Conad. Orari, telefono 0721 000000 e indicazioni."} -->
+{{> head}}
+{{> header}}
+
+<section class="intestazione">
+  <div class="contenitore">
+    <p class="etichetta">Contatti</p>
+    <h1><span class="riga"><span>Dove</span></span><span class="riga"><span><em>siamo</em></span></span></h1>
+    <p>Via Rossini 42, Centro Storico, Pesaro: nel cuore della città, con parcheggio facile.</p>
+  </div>
+</section>
+
+<section class="sez" style="padding-top:10px">
+  <div class="contenitore visita">
+    <div>
+      <div class="rivela">
+        <div class="info-riga"><span>Orari <span class="aperto" data-aperto hidden></span></span><div data-orari>{{orari}}</div><small>Si riceve solo su appuntamento.</small></div>
+        <div class="info-riga"><span>Telefono</span><a href="tel:{{telefonoLink}}">{{telefono}}</a></div>
+        <div class="info-riga"><span>Indirizzo</span><a href="{{mappaLink}}" target="_blank" rel="noopener">{{indirizzo}}</a></div>
+      </div>
+      <div class="bottoni rivela">
+        <a class="btn btn--pieno" href="/prenota/" data-booking-open>Prenota online</a>
+        {{?whatsapp}}<a class="btn btn--whatsapp" href="{{whatsappLink}}" target="_blank" rel="noopener">WhatsApp</a>{{/whatsapp}}{{^whatsapp}}<a class="btn btn--vetro" href="tel:{{telefonoLink}}">Chiama</a>{{/whatsapp}}
+        <a class="btn btn--vetro" href="{{mappaLink}}" target="_blank" rel="noopener">Indicazioni</a>
+      </div>
+    </div>
+    <div class="mappa rivela-foto" style="min-height:460px">
+      <div class="mappa__consenso" data-mappa-consenso>
+        <p>La mappa è di Google Maps, che può usare cookie.</p>
+        <button class="btn btn--vetro" type="button" data-mappa-mostra>Mostra la mappa</button>
+        <a href="{{mappaLink}}" target="_blank" rel="noopener">Apri in Google Maps</a>
+      </div>
+      <iframe data-mappa-src="{{mappaEmbed}}" hidden title="Mappa: Atelier Vela Hair a Centro Storico" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+{{> recensioni}}
+{{> footer}}

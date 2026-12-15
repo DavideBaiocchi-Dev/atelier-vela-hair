@@ -1,0 +1,21 @@
+{
+  "_nota": "Foto dei lavori (dal sito attuale del salone). Per aggiungerne una: metti il file in src/img/ e aggiungi una riga qui. L'ordine è quello dello slider.",
+  "lavori": [
+    { "file": "lavoro-01.jpg", "titolo": "Biondo luminoso", "tipo": "Colore e piega" },
+    { "file": "lavoro-03.jpg", "titolo": "Rame intenso", "tipo": "Colore" },
+    { "file": "lavoro-02.jpg", "titolo": "Balayage dorato", "tipo": "Schiariture" },
+    { "file": "lavoro-12.jpg", "titolo": "Bordeaux", "tipo": "Colore" },
+    { "file": "lavoro-15.jpg", "titolo": "Pixie platino", "tipo": "Taglio e colore" },
+    { "file": "lavoro-04.jpg", "titolo": "Castano caramello", "tipo": "Schiariture" },
+    { "file": "lavoro-07.jpg", "titolo": "Biondo perla", "tipo": "Colore" },
+    { "file": "lavoro-08.jpg", "titolo": "Onde morbide", "tipo": "Piega" },
+    { "file": "lavoro-10.jpg", "titolo": "Liscio specchio", "tipo": "Piega" },
+    { "file": "lavoro-09.jpg", "titolo": "Biondo ghiaccio", "tipo": "Schiariture" },
+    { "file": "lavoro-06.jpg", "titolo": "Biondo miele", "tipo": "Schiariture" },
+    { "file": "lavoro-11.jpg", "titolo": "Platino", "tipo": "Colore" },
+    { "file": "lavoro-13.jpg", "titolo": "Biondo cenere", "tipo": "Colore" },
+    { "file": "lavoro-05.jpg", "titolo": "Onde dorate", "tipo": "Piega" },
+    { "file": "lavoro-14.jpg", "titolo": "Degradé naturale", "tipo": "Schiariture" },
+    { "file": "lavoro-16.jpg", "titolo": "Lob biondo", "tipo": "Taglio e piega" }
+  ]
+}

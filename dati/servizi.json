@@ -1,0 +1,38 @@
+{
+  "_nota": "Listino di RISERVA: si usa solo se durante la build la piattaforma non risponde. Il listino vero si modifica dal pannello /admin e il sito lo legge da li'.",
+  "servizi": [
+    { "category": "Tagli", "name": "Taglio donna", "durationMinutes": 60, "price": 35, "description": "Consulenza, shampoo, taglio e piega" },
+    { "category": "Tagli", "name": "Taglio uomo", "durationMinutes": 30, "price": 20, "description": "Shampoo, taglio e styling" },
+    { "category": "Tagli", "name": "Taglio bambini", "durationMinutes": 30, "price": 15, "description": "Fino a 12 anni" },
+    { "category": "Pieghe", "name": "Piega capelli corti", "durationMinutes": 30, "price": 18, "description": "Shampoo e piega" },
+    { "category": "Pieghe", "name": "Piega capelli lunghi", "durationMinutes": 45, "price": 25, "description": "Shampoo e piega, liscia o mossa" },
+    { "category": "Pieghe", "name": "Acconciatura per eventi", "durationMinutes": 60, "price": 45, "description": "Raccolti e semiraccolti per cerimonie" },
+    { "category": "Colore", "name": "Ritocco radici", "durationMinutes": 75, "price": 40, "description": "Colore sulla ricrescita e piega" },
+    { "category": "Colore", "name": "Colore completo", "durationMinutes": 90, "price": 50, "description": "Colore su tutta la lunghezza e piega" },
+    { "category": "Colore", "name": "Schiariture e balayage", "durationMinutes": 150, "price": 90, "description": "Schiariture su misura, tonalizzazione e piega" },
+    { "category": "Colore", "name": "Gloss tonalizzante", "durationMinutes": 30, "price": 20, "description": "Ravviva riflessi e lucentezza" },
+    { "category": "Trattamenti tricologici", "name": "Analisi tricologica", "durationMinutes": 30, "price": 25, "description": "Check-up di cute e capelli e consiglio personalizzato" },
+    { "category": "Trattamenti tricologici", "name": "Trattamento cuoio capelluto", "durationMinutes": 45, "price": 35, "description": "Per cute grassa, secca, sensibile o forfora" },
+    { "category": "Trattamenti tricologici", "name": "Trattamento anticaduta", "durationMinutes": 45, "price": 40, "description": "Trattamento in salone con prodotti professionali" },
+    { "category": "Trattamenti tricologici", "name": "Ricostruzione capelli", "durationMinutes": 30, "price": 25, "description": "Nutrimento profondo per capelli sfibrati" }
+  ],
+  "orari": {
+    "0": [],
+    "1": [],
+    "2": [
+      { "start": "09:00", "end": "18:00" }
+    ],
+    "3": [
+      { "start": "09:00", "end": "18:00" }
+    ],
+    "4": [
+      { "start": "09:00", "end": "18:00" }
+    ],
+    "5": [
+      { "start": "09:00", "end": "19:00" }
+    ],
+    "6": [
+      { "start": "08:30", "end": "18:30" }
+    ]
+  }
+}

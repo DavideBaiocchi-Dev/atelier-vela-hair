@@ -1,0 +1,162 @@
+<!--meta {"titolo": "Atelier Vela Hair | Parrucchiere a Centro Storico, Pesaro", "descrizione": "Salone di parrucchiere a Centro Storico (Pesaro): tagli, colore, schiariture, pieghe e trattamenti tricologici con tricocamera. Prenota online."} -->
+{{> head}}
+{{> header}}
+
+<!-- HERO: slideshow con i lavori del salone -->
+<section class="hero" data-hero data-durata="6000" aria-label="I nostri lavori">
+  <!-- Solo foto senza il logo stampato sullo sfondo: non deve sovrapporsi al titolo -->
+  <div class="hero__slide is-attiva"><img src="/img/lavoro-01.jpg" alt="" fetchpriority="high"></div>
+  <div class="hero__slide"><img src="/img/lavoro-02.jpg" alt=""></div>
+  <div class="hero__slide"><img src="/img/lavoro-04.jpg" alt=""></div>
+  <div class="hero__slide"><img src="/img/lavoro-06.jpg" alt=""></div>
+  <div class="contenitore hero__testo">
+    <p class="hero__luogo">Centro Storico · Pesaro</p>
+    <h1><span class="riga"><span>Capelli belli,</span></span><span class="riga"><span><em>cute sana.</em></span></span></h1>
+    <p class="hero__sotto">Taglio, colore e trattamenti tricologici in un salone pensato per prendersi cura di te, dalla radice alle punte.</p>
+    <div class="bottoni">
+      <a class="btn btn--pieno" href="/prenota/" data-booking-open>Prenota ora</a>
+      <a class="btn btn--vetro" href="/galleria/">I nostri lavori</a>
+    </div>
+  </div>
+  <div class="hero__indicatori" data-indicatori></div>
+</section>
+
+<div class="nastro" aria-hidden="true">
+  <div class="nastro__scorre">
+    <span>Taglio</span><i>✦</i><span>Colore</span><i>✦</i><span>Schiariture</span><i>✦</i><span>Piega</span><i>✦</i><span>Tricologia</span><i>✦</i><span>Davines</span><i>✦</i>
+    <span>Taglio</span><i>✦</i><span>Colore</span><i>✦</i><span>Schiariture</span><i>✦</i><span>Piega</span><i>✦</i><span>Tricologia</span><i>✦</i><span>Davines</span><i>✦</i>
+  </div>
+</div>
+
+<!-- BENVENUTO -->
+<section class="sez chiaro" aria-labelledby="titolo-intro">
+  <div class="contenitore intro">
+    <div class="collage">
+      <div class="collage__1 rivela-foto"><img src="/img/salone.jpg" alt="L'interno di Atelier Vela Hair con gli specchi tondi e le piante" loading="lazy"></div>
+      <div class="collage__2 rivela-foto"><img src="/img/lavoro-04.jpg" alt="Piega su capelli castano caramello" loading="lazy"></div>
+      <svg class="collage__timbro" viewBox="0 0 120 120" aria-hidden="true">
+        <defs><path id="cerchio" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+        <text><textPath href="#cerchio">Atelier Vela Hair · dal 2024 · Pesaro ·</textPath></text>
+      </svg>
+    </div>
+    <div>
+      <p class="etichetta rivela">Benvenuta da IM</p>
+      <h2 id="titolo-intro" class="rivela">Il tuo salone a <em>Centro Storico</em></h2>
+      <p class="grande rivela">Un ambiente luminoso, il verde delle piante e il tempo di <em>ascoltarti</em>.</p>
+      <p class="tenue rivela">Ogni appuntamento inizia con una consulenza: guardiamo i tuoi capelli, parliamo di come li vivi ogni giorno e costruiamo insieme il risultato giusto per te. Dal taglio al colore, fino alla cura del cuoio capelluto.</p>
+      <div class="firma rivela"><strong>Elena</strong><span>Fondatrice</span></div>
+      <div class="numeri rivela">
+        <div><strong>2024</strong><span>apertura del salone</span></div>
+        <div><strong>4</strong><span>mondi: taglio, colore, piega, tricologia</span></div>
+        <div><strong>1:1</strong><span>solo su appuntamento</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIZI -->
+<section class="sez" aria-labelledby="titolo-servizi">
+  <div class="contenitore">
+    <div class="testa-sez">
+      <div>
+        <p class="etichetta rivela">Cosa facciamo</p>
+        <h2 id="titolo-servizi" class="rivela">I nostri <em>servizi</em></h2>
+      </div>
+      <div class="frecce"><button class="freccia" type="button" data-scorri="servizi" data-dir="-1" aria-label="Indietro">←</button><button class="freccia" type="button" data-scorri="servizi" data-dir="1" aria-label="Avanti">→</button></div>
+    </div>
+    <div class="carosello" id="servizi">
+      <a class="servizio-card rivela" href="/servizi/#tagli"><img src="/img/servizio-taglio.jpg" alt="" loading="lazy"><span class="servizio-card__n">01</span><div class="servizio-card__testo"><h3>Taglio</h3><p>Linee moderne e tecniche di precisione, pensate per il tuo viso e facili da gestire ogni giorno.</p><span class="link-freccia">Scopri</span></div></a>
+      <a class="servizio-card rivela" href="/servizi/#colore"><img src="/img/servizio-colore.jpg" alt="" loading="lazy"><span class="servizio-card__n">02</span><div class="servizio-card__testo"><h3>Colore</h3><p>Balayage, schiariture e riflessi luminosi, con prodotti delicati e nutrienti.</p><span class="link-freccia">Scopri</span></div></a>
+      <a class="servizio-card rivela" href="/servizi/#pieghe"><img src="/img/servizio-piega.jpg" alt="" loading="lazy"><span class="servizio-card__n">03</span><div class="servizio-card__testo"><h3>Piega</h3><p>Volume, onde morbide o liscio specchio: per tutti i giorni o per un'occasione speciale.</p><span class="link-freccia">Scopri</span></div></a>
+      <a class="servizio-card rivela" href="/tricologia/"><img src="/img/servizio-tricologia.jpg" alt="" loading="lazy"><span class="servizio-card__n">04</span><div class="servizio-card__testo"><h3>Tricologia</h3><p>Analisi con tricocamera e trattamenti mirati per la salute del cuoio capelluto.</p><span class="link-freccia">Scopri</span></div></a>
+    </div>
+    <p class="scorri-nota">Scorri</p>
+  </div>
+</section>
+
+<!-- TRICOLOGIA -->
+<section class="sez" style="padding-top:0" aria-labelledby="titolo-trico">
+  <div class="contenitore trico">
+    <div class="trico__foto">
+      <div class="rivela-foto"><img src="/img/tricocamera.jpg" alt="La tricocamera di Atelier Vela Hair per l'analisi del cuoio capelluto" loading="lazy"></div>
+      <span class="trico__badge">Tricocamera in salone</span>
+    </div>
+    <div>
+      <p class="etichetta rivela">Tricologia</p>
+      <h2 id="titolo-trico" class="rivela">La bellezza parte <em>dalla radice</em></h2>
+      <p class="tenue rivela">Con la tricocamera osserviamo in tempo reale lo stato di cute e capelli. Così capiamo cosa serve davvero e scegliamo il trattamento più adatto.</p>
+      <ul class="punti rivela">
+        <li><b>01</b><div><strong>Analisi</strong><span>Osserviamo cuoio capelluto e fibra capillare da vicino, insieme a te.</span></div></li>
+        <li><b>02</b><div><strong>Trattamento</strong><span>Protocolli mirati per cute grassa, secca, sensibile, forfora o diradamento.</span></div></li>
+        <li><b>03</b><div><strong>Cura a casa</strong><span>La routine giusta per mantenere i risultati nel tempo.</span></div></li>
+      </ul>
+      <div class="bottoni rivela">
+        <a class="btn btn--pieno" href="/prenota/" data-booking-open data-servizio="Analisi tricologica">Prenota l'analisi</a>
+        <a class="link-freccia" href="/tricologia/" style="align-self:center">Scopri di più</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LAVORI -->
+<section class="sez chiaro" aria-labelledby="titolo-lavori">
+  <div class="contenitore">
+    <div class="testa-sez">
+      <div>
+        <p class="etichetta rivela">I nostri lavori</p>
+        <h2 id="titolo-lavori" class="rivela">Fatti <em>da noi</em></h2>
+      </div>
+      <div class="frecce"><button class="freccia" type="button" data-scorri="lavori" data-dir="-1" aria-label="Indietro">←</button><button class="freccia" type="button" data-scorri="lavori" data-dir="1" aria-label="Avanti">→</button></div>
+    </div>
+    <div class="carosello lavori-strip" id="lavori">{{striscia:8}}
+    </div>
+    <p class="scorri-nota">Scorri</p>
+    <p class="rivela" style="margin-top:2rem"><a class="link-freccia" href="/galleria/">Guarda tutti i lavori</a></p>
+  </div>
+</section>
+
+<!-- PRODOTTI -->
+<section class="sez" aria-labelledby="titolo-prodotti">
+  <div class="contenitore prodotti">
+    <div class="prodotti__foto rivela-foto"><img src="/img/prodotti.jpg" alt="Lo scaffale dei prodotti Davines in salone" loading="lazy"></div>
+    <div>
+      <p class="etichetta rivela">Shop prodotti</p>
+      <h2 id="titolo-prodotti" class="rivela">La cura <em>continua a casa</em></h2>
+      <p class="marchio rivela">DAVINES</p>
+      <p class="tenue rivela">In salone lavoriamo con prodotti professionali Davines, Framesi, I.C.O.N. e Nashi Argan. Scegli online quelli che ti servono e passa a ritirarli: ti consigliamo noi i più adatti ai tuoi capelli.</p>
+      <div class="bottoni rivela"><a class="btn btn--pieno" href="/shop/">Vai allo shop</a></div>
+    </div>
+  </div>
+</section>
+
+{{> recensioni}}
+
+<!-- VIENI A TROVARCI -->
+<section class="sez" aria-labelledby="titolo-visita">
+  <div class="contenitore visita">
+    <div>
+      <p class="etichetta rivela">Vieni a trovarci</p>
+      <h2 id="titolo-visita" class="rivela">Dove <em>siamo</em></h2>
+      <div class="rivela">
+        <div class="info-riga"><span>Indirizzo</span><a href="{{mappaLink}}" target="_blank" rel="noopener">Via Rossini 42,<br>Centro Storico</a><small>Vicino alla Conad, nel centro commerciale. Parcheggio facile.</small></div>
+        <div class="info-riga"><span>Telefono</span><a href="tel:{{telefonoLink}}">{{telefono}}</a></div>
+        <div class="info-riga"><span>Orari <span class="aperto" data-aperto hidden></span></span><div data-orari>{{orari}}</div></div>
+      </div>
+      <div class="bottoni rivela">
+        <a class="btn btn--pieno" href="/dove-siamo/">Mappa e indicazioni</a>
+        {{?whatsapp}}<a class="btn btn--whatsapp" href="{{whatsappLink}}" target="_blank" rel="noopener">WhatsApp</a>{{/whatsapp}}{{^whatsapp}}<a class="btn btn--vetro" href="tel:{{telefonoLink}}">Chiama</a>{{/whatsapp}}
+      </div>
+    </div>
+    <div class="mappa rivela-foto">
+      <div class="mappa__consenso" data-mappa-consenso>
+        <p>La mappa è di Google Maps, che può usare cookie.</p>
+        <button class="btn btn--vetro" type="button" data-mappa-mostra>Mostra la mappa</button>
+        <a href="{{mappaLink}}" target="_blank" rel="noopener">Apri in Google Maps</a>
+      </div>
+      <iframe data-mappa-src="{{mappaEmbed}}" hidden title="Mappa: Atelier Vela Hair a Centro Storico" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+{{> cta}}
+{{> footer}}

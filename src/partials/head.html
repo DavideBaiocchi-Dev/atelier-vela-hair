@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{{titolo}}</title>
+  <meta name="description" content="{{descrizione}}">
+  <link rel="canonical" href="{{canonical}}">
+  <meta name="theme-color" content="#121110">
+
+  <!-- Anteprima quando il link viene condiviso (WhatsApp, Facebook…) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{titolo}}">
+  <meta property="og:description" content="{{descrizione}}">
+  <meta property="og:image" content="{{urlSito}}/img/og.jpg">
+  <meta property="og:locale" content="it_IT">
+
+  <!-- Attiva le animazioni solo se JavaScript funziona (evita contenuti invisibili) -->
+  <script>document.documentElement.classList.add("js")</script>
+
+  <link rel="icon" href="/img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+
+  <!-- Font: Cormorant Garamond (titoli), Manrope (testi), Great Vibes (corsivo del logo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@400;500;700;800&family=Great+Vibes&display=swap">
+
+  <link rel="stylesheet" href="/css/style.css?v={{versione}}">
+
+  <!-- Dati strutturati: aiutano Google a mostrare indirizzo, telefono e orari -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "{{nome}}",
+    "telephone": "{{telefonoLink}}",
+    "url": "{{urlSito}}",
+    "image": "{{urlSito}}/img/og.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Via Rossini 42",
+      "addressLocality": "Centro Storico, Pesaro",
+      "addressRegion": "PU",
+      "addressCountry": "IT"
+    }
+  }
+  </script>
+</head>
+<body class="{{classeBody}}">
+<a class="salta" href="#contenuto">Vai al contenuto</a>

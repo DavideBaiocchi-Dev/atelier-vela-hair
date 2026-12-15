@@ -1,0 +1,31 @@
+{
+  "_nota": "Dati del salone usati in tutte le pagine. Nelle pagine si scrivono come {{chiave}} (es. {{telefono}}).",
+
+  "nome": "Atelier Vela Hair",
+  "indirizzo": "Via Rossini 42, 61121 Centro Storico, Pesaro (PU)",
+  "telefono": "0721 000000",
+  "telefonoLink": "+390721000000",
+
+  "_notaWhatsapp": "Cellulare con WhatsApp in formato internazionale, senza + e senza spazi (es. 393331234567). VUOTO = i pulsanti WhatsApp non compaiono e al loro posto ci sono Chiama/Indicazioni. Il fisso 0721 000000 NON ha WhatsApp.",
+  "whatsapp": "",
+  "whatsappMessaggio": "Ciao! Vorrei informazioni per un appuntamento.",
+
+  "instagram": "",
+  "email": "",
+
+  "_notaMappa": "Testo cercato su Google Maps per la mappa e per il pulsante 'Indicazioni'.",
+  "mappaQuery": "Atelier Vela Hair, Via Rossini 42, Centro Storico, Pesaro",
+
+  "_notaRecensioni": "Link per lasciare una recensione su Google (dalla scheda Google del salone: 'Chiedi recensioni'). Se vuoto si usa la ricerca su Google Maps.",
+  "linkRecensioniGoogle": "",
+
+  "_notaPrenotazioni": "Piattaforma Booking Platform: indirizzo del server e codice del negozio.",
+  "piattaforma": "https://booking.example.com",
+  "negozio": "atelier-vela-hair",
+
+  "_notaCredito": "Firma in fondo a ogni pagina.",
+  "creditoNome": "Davide Baiocchi",
+  "creditoLink": "https://github.com/DavideBaiocchi-Dev",
+
+  "urlSito": "https://www.atelier-vela-hair.it"
+}

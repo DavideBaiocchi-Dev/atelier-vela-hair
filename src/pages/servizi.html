@@ -1,0 +1,34 @@
+<!--meta {"titolo": "Servizi e prezzi | Atelier Vela Hair, Pesaro", "descrizione": "Tagli, colore, schiariture, pieghe e trattamenti tricologici a Centro Storico: durata e prezzi indicativi. Prenota online."} -->
+{{> head}}
+{{> header}}
+
+<section class="intestazione">
+  <div class="contenitore">
+    <p class="etichetta">Listino</p>
+    <h1><span class="riga"><span>Servizi</span></span><span class="riga"><span><em>e prezzi</em></span></span></h1>
+    <p>Ogni servizio inizia con una consulenza. Durate e prezzi sono indicativi e possono variare con lunghezza e tipo di capelli.</p>
+  </div>
+</section>
+
+<div class="banner rivela-foto"><img src="/img/colore-in-corso.jpg" alt="Una colorazione in corso da Atelier Vela Hair"></div>
+
+<section class="sez chiaro" style="margin-top:-140px;padding-top:200px">
+  <div class="contenitore stretto">
+    <nav class="filtri" aria-label="Categorie" data-filtri>
+      <a href="#tagli">Tagli</a>
+      <a href="#pieghe">Pieghe</a>
+      <a href="#colore">Colore</a>
+      <a href="#trattamenti-tricologici">Tricologia</a>
+    </nav>
+
+    <!-- Il listino arriva dalla piattaforma: si modifica dal pannello /admin -->
+    <div class="listino" data-listino>
+      {{listino}}
+    </div>
+
+    <p class="nota">Non trovi quello che cerchi? <a href="tel:{{telefonoLink}}">Chiamaci</a>{{?whatsapp}} o <a href="{{whatsappLink}}" target="_blank" rel="noopener">scrivici su WhatsApp</a>{{/whatsapp}}: troviamo insieme la soluzione.</p>
+  </div>
+</section>
+
+{{> cta}}
+{{> footer}}

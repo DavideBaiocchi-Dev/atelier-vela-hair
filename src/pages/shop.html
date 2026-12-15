@@ -1,0 +1,96 @@
+<!--meta {"titolo": "Shop prodotti | Atelier Vela Hair, Pesaro", "descrizione": "Prodotti professionali Davines, Framesi, I.C.O.N. e Nashi Argan: scegli online e ritira in salone a Centro Storico, Pesaro."} -->
+{{> head}}
+{{> header}}
+
+<section class="intestazione">
+  <div class="contenitore">
+    <p class="etichetta">Shop</p>
+    <h1><span class="riga"><span>I nostri</span></span><span class="riga"><span><em>prodotti</em></span></span></h1>
+    <p>{{numeroProdotti}} prodotti professionali scelti da noi. Mettili nella borsa, invia la richiesta e passa a ritirarli in salone: paghi al ritiro.</p>
+    <div class="shop-marchi" aria-hidden="true"><span>Davines</span><span>Framesi</span><span>I.C.O.N.</span><span>Nashi Argan</span></div>
+  </div>
+</section>
+
+<!--
+  SHOP "ritira in salone": il cliente sceglie i prodotti e invia la richiesta
+  al salone (arriva come notifica nell'app della titolare). Nessun pagamento
+  online, nessun account. I prodotti si gestiscono dall'app del salone;
+  dati/prodotti.json è solo la riserva se la piattaforma non risponde.
+-->
+<section class="sez chiaro shop" data-shop>
+  <div class="contenitore">
+    <div class="shop-barra" data-shop-barra>
+      <label class="shop-cerca">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input type="search" placeholder="Cerca: shampoo, anticaduta, ricci…" data-cerca aria-label="Cerca un prodotto">
+      </label>
+      <div class="shop-filtri" role="group" aria-label="Marca" data-filtri-marca>
+        <button type="button" class="shop-filtri__consigliati" data-filtro-consigliati aria-pressed="false">★ {{etichettaConsigliati}}</button><button type="button" class="is-attivo" data-filtro-marca="">Tutte</button>{{filtriMarca}}
+      </div>
+      <div class="shop-filtri shop-filtri--tipo" role="group" aria-label="Tipo di prodotto">
+        <button type="button" class="is-attivo" data-filtro-tipo="">Tutti</button><span data-filtri-tipo>{{filtriTipo}}</span>
+      </div>
+    </div>
+    <p class="shop-conteggio" data-conteggio aria-live="polite"></p>
+    <div class="shop-griglia" data-griglia>{{prodotti}}
+    </div>
+    <p class="shop-vuoto" data-vuoto hidden>Nessun prodotto trovato. Prova con un'altra parola o chiedici un consiglio.</p>
+
+    <div class="shop-consiglio rivela">
+      <p class="etichetta">Non sai cosa scegliere?</p>
+      <p class="grande">Ti consigliamo noi il prodotto giusto, magari dopo un'<em>analisi della cute</em>.</p>
+      <div class="bottoni">
+        {{?whatsapp}}<a class="btn btn--scuro" href="{{whatsappLink}}" target="_blank" rel="noopener">Chiedi su WhatsApp</a>{{/whatsapp}}{{^whatsapp}}<a class="btn btn--scuro" href="tel:{{telefonoLink}}">Chiedi un consiglio</a>{{/whatsapp}}
+        <a class="btn btn--bordo" href="/tricologia/">Analisi tricologica</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pulsante "borsa" flottante -->
+<button class="borsa-btn" type="button" data-apri-borsa aria-label="Apri la borsa" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+  <span>Borsa</span><b data-borsa-numero>0</b>
+</button>
+
+<!-- Scheda del prodotto -->
+<div class="foglio" data-foglio="prodotto" hidden>
+  <div class="foglio__velo" data-chiudi></div>
+  <div class="foglio__pannello" role="dialog" aria-modal="true" aria-labelledby="scheda-nome">
+    <button class="foglio__x" type="button" data-chiudi aria-label="Chiudi">×</button>
+    <div class="scheda" data-scheda></div>
+  </div>
+</div>
+
+<!-- Borsa: riepilogo e invio della richiesta -->
+<div class="foglio" data-foglio="borsa" hidden>
+  <div class="foglio__velo" data-chiudi></div>
+  <div class="foglio__pannello foglio__pannello--borsa" role="dialog" aria-modal="true" aria-labelledby="titolo-borsa">
+    <button class="foglio__x" type="button" data-chiudi aria-label="Chiudi">×</button>
+    <p class="etichetta">Ritiro in salone</p>
+    <h2 id="titolo-borsa">La tua <em>borsa</em></h2>
+    <div data-borsa-elenco></div>
+    <form class="borsa-form" data-borsa-form hidden novalidate>
+      <div class="borsa-totale"><span>Totale</span><strong data-borsa-totale>0,00 €</strong></div>
+      <label><span>Nome e cognome</span><input name="nome" required autocomplete="name" maxlength="80"></label>
+      <label><span>Telefono</span><input name="telefono" type="tel" inputmode="tel" required autocomplete="tel" maxlength="25" placeholder="Per avvisarti quando è pronto"></label>
+      <label><span>Email <small>(facoltativa, ti mandiamo il riepilogo)</small></span><input name="email" type="email" inputmode="email" autocomplete="email" maxlength="120"></label>
+      <label><span>Quando passi a ritirarli? <small>(facoltativo)</small></span><input name="quando" placeholder="Es. sabato mattina, al mio prossimo appuntamento…" maxlength="200"></label>
+      <input name="website" class="trappola" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <p class="borsa-errore" data-borsa-errore role="alert" hidden></p>
+      <button class="btn btn--pieno" type="submit" data-borsa-invia>Invia la richiesta</button>
+      <p class="nota">Nessun pagamento online e nessun account: prepariamo i prodotti e paghi al ritiro in salone. Inviando accetti l'<a href="{{privacyLink}}" target="_blank" rel="noopener">informativa privacy</a>.</p>
+    </form>
+    <div class="borsa-ok" data-borsa-ok hidden>
+      <p class="etichetta">Richiesta inviata</p>
+      <p class="grande">Grazie! Abbiamo ricevuto la tua richiesta: ti avvisiamo quando i prodotti sono <em>pronti in salone</em>.</p>
+      <p class="nota" data-borsa-ok-numero></p>
+      <button class="btn btn--bordo" type="button" data-chiudi>Continua a guardare</button>
+    </div>
+  </div>
+</div>
+
+<script>window.PRODOTTI = {{prodottiJson}}; window.SHOP = { piattaforma: "{{piattaforma}}", negozio: "{{negozio}}", telefono: "{{telefonoLink}}", etichetta: "{{etichettaConsigliati}}" };</script>
+<script src="/js/prodotti.js?v={{versione}}" defer></script>
+<script src="/js/shop.js?v={{versione}}" defer></script>
+{{> footer}}

@@ -1,0 +1,30 @@
+<!--meta {"titolo": "I nostri lavori | Atelier Vela Hair, Pesaro", "descrizione": "Colori, schiariture, tagli e pieghe realizzati da Atelier Vela Hair a Centro Storico, Pesaro."} -->
+{{> head}}
+{{> header}}
+
+<section class="intestazione">
+  <div class="contenitore">
+    <p class="etichetta">Galleria</p>
+    <h1><span class="riga"><span>I nostri</span></span><span class="riga"><span><em>lavori</em></span></span></h1>
+    <p>Colori, schiariture, tagli e pieghe nati in salone. Scorri col dito, usa le frecce o tocca una miniatura.</p>
+  </div>
+</section>
+
+<section class="sez" style="padding-top:8px">
+  <div class="contenitore galleria-pagina">
+    <!-- Le foto e i titoli si modificano in dati/lavori.json -->
+    {{slider}}
+    <div class="rivela">
+      <p class="etichetta">Ogni look è su misura</p>
+      <p class="grande">Partiamo sempre da <em>te</em>: forma del viso, stile di vita e salute dei capelli.</p>
+      <p class="tenue">Ti piace uno di questi risultati? Prenota una consulenza: lo adattiamo ai tuoi capelli e al tuo stile.</p>
+      <div class="bottoni">
+        <a class="btn btn--pieno" href="/prenota/" data-booking-open>Prenota la consulenza</a>
+        <a class="btn btn--bordo" href="/servizi/">Servizi e prezzi</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{> cta}}
+{{> footer}}

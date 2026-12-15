@@ -1,0 +1,21 @@
+<!--meta {"titolo": "Prenota online | Atelier Vela Hair", "descrizione": "Prenota il tuo appuntamento da Atelier Vela Hair: scegli servizio, giorno e orario libero e ricevi la conferma."} -->
+{{> head}}
+{{> header}}
+
+<!--
+  Pagina di prenotazione "fissa": utile da linkare su Instagram, Google o
+  WhatsApp. Il modulo è quello della piattaforma, incorporato qui sotto.
+  Da tutte le altre pagine i pulsanti "Prenota" aprono lo stesso modulo in un popup.
+-->
+<section class="prenota">
+  <div class="contenitore prenota__intro">
+    <p class="etichetta" style="justify-content:center">Solo su appuntamento</p>
+    <h1>Prenota <em>online</em></h1>
+    <p>Scegli servizio, giorno e orario libero. Preferisci parlarci? <a href="tel:{{telefonoLink}}">Chiama {{telefono}}</a></p>
+  </div>
+  <div class="prenota__riquadro">
+    <iframe src="{{piattaforma}}/widget/booking.html?shop={{negozio}}" title="Prenotazione Atelier Vela Hair" data-prenota-iframe></iframe>
+  </div>
+</section>
+
+{{> footer}}

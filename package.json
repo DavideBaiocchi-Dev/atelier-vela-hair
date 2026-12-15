@@ -1,0 +1,12 @@
+{
+  "name": "atelier-vela-hair",
+  "version": "1.0.0",
+  "description": "Sito di Atelier Vela Hair (Centro Storico, Pesaro). Prenotazioni tramite la piattaforma Booking Platform.",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node scripts/dev.js"
+  },
+  "license": "UNLICENSED"
+}

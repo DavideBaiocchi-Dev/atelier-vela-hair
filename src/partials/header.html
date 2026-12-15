@@ -1,0 +1,31 @@
+<header class="testata" data-testata>
+  <div class="contenitore testata__barra">
+    <a class="logo" href="/" aria-label="{{nome}}, torna alla home">
+      <img src="/img/logo.png" alt="" width="46" height="46">
+      <span class="logo__testo"><strong>IM</strong><span>Hair Studio</span></span>
+    </a>
+    <a class="btn btn--pieno testata__prenota" href="/prenota/" data-booking-open>Prenota</a>
+    <button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false" data-menu-btn>
+      <span data-menu-testo>Menu</span><span class="menu-btn__linee" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>
+
+<!-- Menu a tutto schermo (telefono e computer) -->
+<nav class="menu" id="menu" aria-label="Menu principale">
+  <ul>
+    <li><a href="/"{{attivo:index}}><small>01</small>Home</a></li>
+    <li><a href="/servizi/"{{attivo:servizi}}><small>02</small>Servizi</a></li>
+    <li><a href="/tricologia/"{{attivo:tricologia}}><small>03</small>Tricologia</a></li>
+    <li><a href="/galleria/"{{attivo:galleria}}><small>04</small>I nostri lavori</a></li>
+    <li><a href="/shop/"{{attivo:shop}}><small>05</small>Shop</a></li>
+    <li><a href="/chi-siamo/"{{attivo:chi-siamo}}><small>06</small>Chi siamo</a></li>
+    <li><a href="/dove-siamo/"{{attivo:dove-siamo}}><small>07</small>Dove siamo</a></li>
+  </ul>
+  <div class="menu__piede">
+    <a class="btn btn--pieno" href="/prenota/" data-booking-open>Prenota online</a>
+    <a href="tel:{{telefonoLink}}">{{telefono}}</a>
+    <span>{{indirizzo}}</span>
+  </div>
+</nav>
+<main id="contenuto">

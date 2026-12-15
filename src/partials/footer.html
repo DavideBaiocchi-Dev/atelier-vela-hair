@@ -1,0 +1,76 @@
+</main>
+
+<footer class="piede">
+  <div class="contenitore">
+    <p class="piede__grande"><a href="/prenota/" data-booking-open>Prenota<br><em>il tuo look</em> →</a></p>
+    <div class="piede__griglia">
+      <div>
+        <a class="logo" href="/">
+          <img src="/img/logo.png" alt="" width="46" height="46">
+          <span class="logo__testo"><strong>IM</strong><span>Hair Studio</span></span>
+        </a>
+        <p style="margin-top:18px;max-width:30ch">Taglio, colore e benessere del cuoio capelluto a Centro Storico, Pesaro. Si riceve solo su appuntamento.</p>
+      </div>
+      <div>
+        <h3>Contatti</h3>
+        <ul>
+          <li><a href="tel:{{telefonoLink}}">{{telefono}}</a></li>
+          {{?whatsapp}}<li><a href="{{whatsappLink}}" target="_blank" rel="noopener">WhatsApp</a></li>{{/whatsapp}}
+          <li><a href="{{mappaLink}}" target="_blank" rel="noopener">{{indirizzo}}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Orari</h3>
+        <div data-orari>{{orari}}</div>
+      </div>
+      <div>
+        <h3>Esplora</h3>
+        <ul>
+          <li><a href="/servizi/">Servizi e prezzi</a></li>
+          <li><a href="/tricologia/">Tricologia</a></li>
+          <li><a href="/galleria/">I nostri lavori</a></li>
+          <li><a href="/shop/">Shop prodotti</a></li>
+          <li><a href="/chi-siamo/">Chi siamo</a></li>
+        </ul>
+      </div>
+    </div>
+    <!-- Nome grande del salone: riempie la larghezza della pagina senza mai uscire -->
+    <p class="piede__marchio" aria-hidden="true"><span>IM</span><b>Hair Studio</b></p>
+    <div class="piede__fondo">
+      <p>© {{anno}} {{nome}}</p>
+      <p><a href="{{privacyLink}}" target="_blank" rel="noopener">Privacy</a> · <button type="button" class="link-cookie" data-cookie-preferenze>Cookie</button> · <a href="{{piattaforma}}/admin/login?shop={{negozio}}" rel="nofollow">Area riservata</a></p>
+      <!-- Firma dello sviluppatore (testo e link in sito.config.json: creditoNome, creditoLink) -->
+      <p class="piede__credito">Sito e prenotazioni sviluppati da <a href="{{creditoLink}}" target="_blank" rel="noopener">{{creditoNome}}</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Barra flottante (solo telefono): Chiama · Prenota · WhatsApp (o Indicazioni, se WhatsApp non c'è) -->
+<nav class="barra-mobile" aria-label="Azioni rapide" data-barra>
+  <a href="tel:{{telefonoLink}}" aria-label="Chiama {{telefono}}">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+  </a>
+  <a class="barra-mobile__prenota" href="/prenota/" data-booking-open>Prenota ora</a>
+  {{^whatsapp}}<a class="barra-mobile__mappa" href="{{mappaLink}}" target="_blank" rel="noopener" aria-label="Indicazioni per arrivare">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+  </a>{{/whatsapp}}{{?whatsapp}}<a href="{{whatsappLink}}" target="_blank" rel="noopener" aria-label="Scrivici su WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .78.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.47-.72-1.7-.8-.23-.09-.4-.13-.56.12s-.64.8-.79.97c-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.3-2.9c-.25-.43.25-.4.71-1.33a.45.45 0 0 0-.02-.42c-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42h-.48a.92.92 0 0 0-.67.31 2.8 2.8 0 0 0-.87 2.08 4.9 4.9 0 0 0 1.02 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.69 2.23.75 3.03.63.49-.07 1.47-.6 1.68-1.18.2-.58.2-1.08.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+  </a>{{/whatsapp}}
+</nav>
+
+<!-- Banner cookie (GDPR): solo cookie tecnici; la mappa di Google si carica dopo il consenso -->
+<div class="cookie" data-cookie role="dialog" aria-live="polite" aria-label="Cookie" hidden>
+  <p><strong>Cookie.</strong> Usiamo solo ciò che serve al sito (nessuna pubblicità o statistica). La mappa di Google Maps, che può usare cookie di Google, si carica solo se accetti. <a href="{{privacyLink}}" target="_blank" rel="noopener">Informativa</a></p>
+  <div class="cookie__bottoni">
+    <button type="button" class="btn btn--pieno" data-cookie-si>Accetta</button>
+    <button type="button" class="btn btn--bordo" data-cookie-no>Solo necessari</button>
+  </div>
+</div>
+
+<!-- Prenotazioni: il widget della piattaforma si apre con qualunque link data-booking-open -->
+<script src="{{piattaforma}}/widget/widget.js" data-shop="{{negozio}}" data-mode="none" defer></script>
+<script>window.SITO = { piattaforma: "{{piattaforma}}", negozio: "{{negozio}}", orari: {{orariJson}} };</script>
+<script src="/js/listino.js?v={{versione}}" defer></script>
+<script src="/js/main.js?v={{versione}}" defer></script>
+</body>
+</html>
